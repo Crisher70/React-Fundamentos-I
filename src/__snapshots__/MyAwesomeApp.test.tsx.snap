@@ -1,0 +1,81 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MyAwesomeApp > should match snapshot 1`] = `
+<div>
+  <div
+    data-testid="div-app"
+  >
+    <h1
+      data-testid="first-name-title"
+    >
+       
+      Adams
+       
+    </h1>
+    <h2>
+       
+      Hernandez
+       
+    </h2>
+    <p
+      class="mi-clase-favorita"
+    >
+       
+      Elden Ring, Smash, Metal Gear
+       
+    </p>
+    <p>
+      4
+    </p>
+    <h1>
+       
+      Activo
+       
+    </h1>
+    <p
+      style="background-color: red; border-radius: 10px; padding: 10px;"
+    >
+      {"zipCode":"ABC-123","country":"Canadá"}
+    </p>
+  </div>
+</div>
+`;
+
+exports[`MyAwesomeApp > should match snapshot 2`] = `
+<div
+  data-testid="div-app"
+>
+  <h1
+    data-testid="first-name-title"
+  >
+     
+    Adams
+     
+  </h1>
+  <h2>
+     
+    Hernandez
+     
+  </h2>
+  <p
+    class="mi-clase-favorita"
+  >
+     
+    Elden Ring, Smash, Metal Gear
+     
+  </p>
+  <p>
+    4
+  </p>
+  <h1>
+     
+    Activo
+     
+  </h1>
+  <p
+    style="background-color: red; border-radius: 10px; padding: 10px;"
+  >
+    {"zipCode":"ABC-123","country":"Canadá"}
+  </p>
+</div>
+`;
